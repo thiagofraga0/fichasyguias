@@ -3,7 +3,7 @@ window.SITE = {
   pixelId: '1798472171083651',                                   // ID do pixel/conjunto de dados do Meta (só números)
   checkoutUrl: 'https://pay.hotmart.com/N108514533E?checkoutMode=10', // link de pagamento do produto principal na Hotmart
   supportEmail: 'soporte@fichasyguias.com',      // e-mail de suporte que aparece nas páginas
-  price: 'US$ 7',
+  price: 'US$ 3,90',
   upsellPrice: 'US$ 12,90'
 };
 
@@ -38,7 +38,7 @@ window.SITE = {
       // (antes os dois disparavam InitiateCheckout e o Meta contava cada checkout em dobro).
       a.addEventListener('click', function () {
         try { if (sessionStorage.getItem('atc_sent')) return; sessionStorage.setItem('atc_sent', '1'); } catch (e) {}
-        window.track('AddToCart', { value: 7, currency: 'USD' });
+        window.track('AddToCart', { value: 3.9, currency: 'USD' });
       });
     });
     document.querySelectorAll('[data-email]').forEach(function (el) {
