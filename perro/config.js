@@ -1,7 +1,7 @@
 // Configuração do site Perro Educado. Preencha o checkoutUrl depois de criar o produto na Hotmart.
 window.SITE = {
   pixelId: '1798472171083651',                // pixel/conjunto de dados do Meta
-  checkoutUrl: 'https://pay.hotmart.com/PENDENTE?checkoutMode=10',  // link de pagamento do produto principal na Hotmart
+  checkoutUrl: 'https://pay.hotmart.com/X108699890J?checkoutMode=10',  // link de pagamento do produto principal na Hotmart
   supportEmail: 'soporte@fichasyguias.com',
   price: 'US$ 4,90',
   value: 4.9,
