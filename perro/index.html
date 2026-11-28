@@ -11,20 +11,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
-<script src="config.js?v=2"></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="config.js?v=3"></script>
 <script>document.addEventListener('DOMContentLoaded',function(){track('ViewContent',{content_name:SITE.product,value:SITE.value,currency:'USD'});});</script>
 </head>
 <body>
 
 <header class="wrap hero">
   <div class="stack">
-    <span class="badge">Para cachorros y perros adultos</span>
-    <h1>Tu perro educado en 21 días, con 10 minutos al día</h1>
-    <p class="lead">Una guía paso a paso para que haga pis en su lugar, deje de morder, no salte sobre la gente y camine sin tirar de la correa. Sin gritos ni castigos.</p>
+    <span class="badge" id="hero-badge">Para cachorros y perros adultos</span>
+    <h1 id="hero-h1">Tu perro educado en 21 días, con 10 minutos al día</h1>
+    <p class="lead" id="hero-lead">Una guía paso a paso para que haga pis en su lugar, deje de morder, no salte sobre la gente y camine sin tirar de la correa. Sin gritos ni castigos.</p>
     <div class="stack" style="gap:10px">
-      <a class="btn" data-buy href="#">Quiero la guía</a>
-      <p class="micro">PDF · Acceso inmediato · Garantía de 7 días</p>
+      <a class="btn" data-buy href="#">Quiero la guía · <span data-price>US$ 4,90</span></a>
+      <p class="micro">PDF + 2 bonos gratis · Acceso inmediato · Garantía de 7 días</p>
     </div>
   </div>
   <img src="img/hero.webp" width="1400" height="1100" alt="Páginas de la guía Perro Educado en 21 Días: portada, día 4 sobre el pis y día 10 sobre las mordidas">
@@ -108,10 +108,15 @@
         <li>Los 10 errores más comunes y cuándo buscar ayuda profesional.</li>
         <li>Hojas para imprimir: seguimiento de 21 días, registro de pis y diploma.</li>
       </ul>
+      <div class="bonos">
+        <p class="bonos-title">+ 2 bonos gratis incluidos</p>
+        <div class="bono"><img src="img/bono-premios.webp" width="900" height="700" alt="Bono Premios que funcionan" loading="lazy"><div><b>Bono 1 · Premios que funcionan</b><p class="micro">Qué darle, cuánto y cuándo. Premios caseros seguros, la lista de alimentos prohibidos y una receta fácil.</p></div></div>
+        <div class="bono"><img src="img/bono-trucos.webp" width="900" height="700" alt="Bono 10 trucos fáciles en 5 minutos" loading="lazy"><div><b>Bono 2 · 10 trucos fáciles en 5 minutos</b><p class="micro">Dar la pata, girar, rodar, "¡bang!" y más, paso a paso. Diversión y ejercicio mental para tu perro.</p></div></div>
+      </div>
       <div>
-        <p class="micro">Pago único</p>
+        <p class="micro">Pago único · guía + 2 bonos</p>
         <p class="price" data-price>US$ 4,90</p>
-        <p class="micro">Al pagar verás el precio convertido a tu moneda.</p>
+        <p class="micro" data-price-note>En el pago verás el precio exacto en tu moneda.</p>
       </div>
       <a class="btn" data-buy href="#">Quiero la guía</a>
       <p class="micro">Acceso inmediato por correo. Se lee en el celular o se imprime. Pagos procesados de forma segura por Hotmart.</p>
@@ -125,6 +130,10 @@
           <li><b>Chile:</b> MACH, Sencillito</li>
         </ul>
         <p class="micro">También tarjeta de débito o crédito y PayPal. Los medios disponibles aparecen al elegir tu país en el pago.</p>
+        <details class="prices"><summary>Ver el precio en cada país</summary>
+          <ul class="pay-list"><li><b>México:</b> $118 MXN (IVA incluido)</li><li><b>Colombia:</b> $18.045 COP</li><li><b>Perú:</b> S/ 19</li><li><b>Chile:</b> $6.357 CLP (IVA incluido)</li><li><b>Argentina:</b> $9.420 ARS</li><li><b>Ecuador:</b> US$ 4,90</li></ul>
+          <p class="micro">Puede variar unos centavos por el tipo de cambio del día.</p>
+        </details>
       </div>
     </div>
   </div>
@@ -133,7 +142,7 @@
 <section class="band-sky">
   <div class="wrap stack">
     <h2>Guías complementarias opcionales</h2>
-    <p>En la página de pago podrás sumar, si quieres, estas guías a precio especial:</p>
+    <p>En la página de pago podrás sumar, si quieres, estas guías por <b data-bump-price>US$ 3,90</b> cada una:</p>
     <div class="bumps">
       <div class="bump"><img src="img/bump-pis.webp" width="900" height="700" alt="Guía Pis en su lugar en 7 días" loading="lazy"><h3>Pis en su lugar en 7 días</h3><p class="micro">Protocolo intensivo con horarios por edad y casos especiales.</p></div>
       <div class="bump"><img src="img/bump-juegos.webp" width="900" height="700" alt="Guía 50 juegos para un perro tranquilo" loading="lazy"><h3>50 juegos para un perro tranquilo</h3><p class="micro">Gasta su energía dentro de casa con cosas que ya tienes.</p></div>
@@ -161,7 +170,7 @@
     <details><summary>¿Sirve para cualquier raza?</summary><p>Sí. Los principios son los mismos para un chihuahua y para un pastor alemán. Solo cambia el ritmo de cada perro.</p></details>
     <details><summary>¿Necesito comprar algo?</summary><p>No. Solo premios pequeños (puede ser parte de su comida), una correa y un par de juguetes. Para los accidentes de pis recomendamos un limpiador enzimático.</p></details>
     <details><summary>¿Usan castigos o collares de castigo?</summary><p>No. Todo el método es con refuerzo positivo: premios, juego y paciencia.</p></details>
-    <details><summary>¿Cómo lo recibo?</summary><p>Apenas se confirma el pago, la Hotmart te envía un correo con el acceso. Si no lo ves, revisa spam o promociones.</p></details>
+    <details><summary>¿Cómo lo recibo?</summary><p>Apenas se confirma el pago, la Hotmart te envía un correo con el acceso a la guía y a los 2 bonos. Si no lo ves, revisa spam o promociones.</p></details>
     <details><summary>¿Es un libro físico?</summary><p>No. Es un PDF que puedes leer en el celular, la tablet o la computadora, o imprimir.</p></details>
     <details><summary>Mi perro gruñe o muerde fuerte, ¿me sirve?</summary><p>Si hay agresividad real hacia personas u otros perros, lo mejor es que lo vea un veterinario o un educador canino en persona. La guía está pensada para los problemas de convivencia del día a día.</p></details>
     <details><summary>¿Cómo puedo pagar?</summary><p>Con tarjeta de débito o crédito, PayPal y medios locales sin tarjeta: Yape y PagoEfectivo en Perú, OXXO y Mercado Pago en México, Nequi, Efecty y PSE en Colombia, Mercado Pago en Argentina, MACH y Sencillito en Chile. En el pago eliges tu país y ves los medios disponibles y el precio en tu moneda.</p></details>
@@ -172,7 +181,7 @@
   <div class="wrap narrow stack" style="text-align:center;justify-items:center">
     <h2>Empiecen hoy con el día 1</h2>
     <a class="btn" data-buy href="#">Quiero la guía</a>
-    <p class="micro">PDF · Acceso inmediato · Garantía de 7 días</p>
+    <p class="micro">PDF + 2 bonos gratis · Acceso inmediato · Garantía de 7 días</p>
   </div>
 </section>
 

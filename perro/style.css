@@ -86,3 +86,12 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 8px; }
 @media (min-width: 760px) { .weeks3 { grid-template-columns: repeat(3, 1fr); } }
 .weeks3 .week ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: .98rem; }
 .note { background: #fff; border-left: 4px solid var(--coral); padding: 14px 16px; border-radius: 0 12px 12px 0; color: var(--muted); font-size: .98rem; }
+
+.bonos { background: var(--peach); border-radius: 20px; padding: 18px; display: grid; gap: 14px; }
+.bonos-title { font-family: var(--display); font-size: 1.25rem; color: var(--coral-dark); margin: 0; }
+.bono { display: grid; grid-template-columns: 120px 1fr; gap: 14px; align-items: center; }
+.bono img { width: 100%; height: auto; border-radius: 12px; background: #fff; }
+.bono b { font-family: var(--display); font-weight: 600; }
+.bono .micro { margin: 4px 0 0; }
+details.prices { margin-top: 10px; }
+details.prices summary { cursor: pointer; color: var(--coral-dark); font-weight: 700; }
