@@ -45,7 +45,7 @@ window.SITE = {
     var q = new URLSearchParams(location.search);
     q.forEach(function (v, k) { if (/^(utm_|src$|sck$|fbclid$)/.test(k)) u.searchParams.set(k, v); });
     if (!u.searchParams.get('src') && q.get('utm_source')) u.searchParams.set('src', q.get('utm_source'));
-    if (!u.searchParams.get('sck') && q.get('utm_campaign')) u.searchParams.set('sck', q.get('utm_campaign'));
+    if (!u.searchParams.get('sck') && (q.get('utm_content') || q.get('utm_campaign'))) u.searchParams.set('sck', q.get('utm_content') || q.get('utm_campaign'));
     return u.toString();
   };
 
