@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu compra está confirmada · Una última cosa</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+<script src="config.js?v=4"></script>
+<style>
+  .up-hero { text-align: center; justify-items: center; }
+  .up-hero img { max-width: 520px; width: 100%; height: auto; }
+  .up-box { background: #fff; border: 3px solid var(--coral); border-radius: 28px; padding: 26px; display: grid; gap: 14px; text-align: center; }
+  .up-no { display: inline-block; margin-top: 6px; color: var(--muted); font-size: .95rem; }
+  .probs { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+  .probs div { background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 10px 14px; font-size: 1rem; }
+</style>
+</head>
+<body>
+<header class="wrap narrow stack up-hero" style="padding-top:34px">
+  <span class="badge">✔ Tu compra está confirmada</span>
+  <h1>Espera: una oferta que solo verás en esta página</h1>
+  <p class="lead" style="max-width:40ch">Tu guía ya va en camino a tu correo. Si tu perro tiene algún problema más difícil que los del plan de 21 días, esto es para ti.</p>
+  <img src="img/upsell-dificiles.webp" width="900" height="700" alt="Guía Problemas Difíciles: 12 planes paso a paso">
+</header>
+
+<section>
+  <div class="wrap narrow stack">
+    <h2>Problemas Difíciles: 12 planes paso a paso</h2>
+    <p>Para cada problema: por qué pasa, el plan día a día y lo que conviene evitar.</p>
+    <div class="probs">
+      <div>🔊 Ladra a todo lo que pasa</div>
+      <div>🎆 Miedo a cohetes y tormentas</div>
+      <div>💩 Se come la caca</div>
+      <div>🍗 Roba comida y revuelve la basura</div>
+      <div>🛋️ Se sube al sillón y a la cama</div>
+      <div>🕳️ Cava en el patio</div>
+      <div>🏍️ Persigue autos, motos o gatos</div>
+      <div>🛁 Odia el baño y el corte de uñas</div>
+      <div>🚗 Nervios o mareos en el auto</div>
+      <div>👶 Llega un bebé a casa</div>
+      <div>🐕 Llega un segundo perro</div>
+      <div>🦴 Gruñe si te acercas a su comida</div>
+    </div>
+  </div>
+</section>
+
+<section class="band-peach">
+  <div class="wrap narrow">
+    <div class="up-box">
+      <p class="micro">Solo en esta página · se agrega a tu compra con un clic</p>
+      <p class="price">US$ 9,90</p>
+      <p class="micro">Se cobra en tu moneda con el mismo medio de pago, sin volver a escribir tus datos. Garantía de 7 días.</p>
+      <!-- HOTMART_UPSELL_WIDGET: pegar aquí el código del Funil de Vendas de la Hotmart -->
+      <div id="hotmart-sales-funnel"></div>
+      <a class="up-no" href="gracias.html">No, gracias. Quiero seguir solo con mi compra.</a>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <p>© 2026 Fichas y Guías. Contacto: <a data-email href="#">soporte</a></p>
+  <nav><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos de uso</a></nav>
+</footer>
+</body>
+</html>
