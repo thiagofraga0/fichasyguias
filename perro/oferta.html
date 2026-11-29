@@ -52,11 +52,12 @@
   <div class="wrap narrow">
     <div class="up-box">
       <p class="micro">Solo en esta página · se agrega a tu compra con un clic</p>
-      <p class="price">US$ 9,90</p>
       <p class="micro">Se cobra en tu moneda con el mismo medio de pago, sin volver a escribir tus datos. Garantía de 7 días.</p>
-      <!-- HOTMART_UPSELL_WIDGET: pegar aquí el código del Funil de Vendas de la Hotmart -->
+      <!-- HOTMART - Sales Funnel Widget -->
       <div id="hotmart-sales-funnel"></div>
-      <a class="up-no" href="gracias.html">No, gracias. Quiero seguir solo con mi compra.</a>
+      <script src="https://checkout.hotmart.com/lib/hotmart-checkout-elements.js"></script>
+      <script>checkoutElements.init('salesFunnel').mount('#hotmart-sales-funnel')</script>
+      <!-- HOTMART - Sales Funnel Widget -->
     </div>
   </div>
 </section>
