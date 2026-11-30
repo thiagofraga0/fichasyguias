@@ -95,3 +95,12 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 8px; }
 .bono .micro { margin: 4px 0 0; }
 details.prices { margin-top: 10px; }
 details.prices summary { cursor: pointer; color: var(--coral-dark); font-weight: 700; }
+
+/* muestra gratis + garantia + depois do pagamento (30/11) */
+.sample { margin-top: 18px; display: grid; gap: 12px; align-items: center; background: #fff; border: 2px dashed var(--coral); border-radius: 16px; padding: 16px 18px; }
+@media (min-width: 760px) { .sample { grid-template-columns: 1fr auto; } }
+.btn-ghost { background: #fff; color: var(--coral); border: 2px solid var(--coral); box-shadow: none; }
+.guar-line { margin: 10px 0 0; font-size: .98rem; }
+.after-pay { margin-top: 14px; background: #fff; border-radius: 14px; padding: 14px 16px; text-align: left; }
+.after-pay ol { margin: 6px 0 6px 20px; padding: 0; }
+.after-pay li { margin: 4px 0; }
