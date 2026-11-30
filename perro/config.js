@@ -6,10 +6,10 @@ window.SITE = {
   price: 'US$ 4,90',
   value: 4.9,
   product: 'Perro Educado en 21 Dias',
-  // preços reais do checkout da Hotmart por país (conferidos em 28/11/2026)
+  // preços reais do checkout da Hotmart por país (conferidos em 28/11/2026; CO atualizado 30/11)
   prices: {
     MX: { main: '$118 MXN', bump: '$95 MXN', note: 'IVA incluido', name: 'México' },
-    CO: { main: '$18.045 COP', bump: '$14.364 COP', note: '', name: 'Colombia' },
+    CO: { main: '$18.119 COP', bump: '$14.422 COP', note: '', name: 'Colombia' },
     PE: { main: 'S/ 19', bump: 'S/ 15', note: '', name: 'Perú' },
     CL: { main: '$6.357 CLP', bump: '$5.060 CLP', note: 'IVA incluido', name: 'Chile' },
     AR: { main: '$9.420 ARS', bump: '$7.497 ARS', note: '', name: 'Argentina' },
